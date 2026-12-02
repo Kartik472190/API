@@ -59,4 +59,4 @@ A lightweight, custom FAST API built from scratch using **Python** and **Flask**
 ```
 
 ## 👨‍💻 Author
-Built from scratch by **[Kartik karn]**
+Built from scratch by **Kartik karn**
