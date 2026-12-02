@@ -4,7 +4,7 @@ A custom FAST API built from scratch in Python using Flask module, featuring cle
 
 # 🚀 [FAST API ]
 
-A lightweight, custom REST API built from scratch using **Python** and **Flask**. Designed to handle HTTP requests cleanly, return structured JSON data, and demonstrate secure backend architecture.
+A lightweight, custom FAST API built from scratch using **Python** and **Flask**. Designed to handle HTTP requests cleanly, return structured JSON data, and demonstrate secure backend architecture.
 
 ## ✨ Features
 - **RESTful Endpoints:** Supports standard HTTP methods (`GET`, `POST`, `PUT`, `DELETE`).
